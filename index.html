@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      href="./images/calcultor.jpg"
+      type="image/x-icon"
+    />
+    <title>Calculator</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    
+    <div class="background">
+      <div class="calculator" role="application" aria-label="Calculator">
+      <div class="calculator-color">
+        <div class="display" aria-live="polite" aria-atomic="true">
+          <div class="expr-line" id="expr"></div>
+          <div class="live-result" id="liveResult"></div>
+          <div class="main-display" id="mainDisplay">0</div>
+        </div>
+
+        <div class="keypad" id="keypad">
+          <button class="btn-fn" data-action="clear">AC</button>
+          <button class="btn-fn" data-action="sign">+/&#8722;</button>
+          <button class="btn-fn" data-action="percent">%</button>
+          <button class="btn-op" data-action="op" data-value="div">
+            &#247;
+          </button>
+
+          <button class="btn-num" data-action="digit" data-value="7">7</button>
+          <button class="btn-num" data-action="digit" data-value="8">8</button>
+          <button class="btn-num" data-action="digit" data-value="9">9</button>
+          <button class="btn-op" data-action="op" data-value="mul">
+            &#215;
+          </button>
+
+          <button class="btn-num" data-action="digit" data-value="4">4</button>
+          <button class="btn-num" data-action="digit" data-value="5">5</button>
+          <button class="btn-num" data-action="digit" data-value="6">6</button>
+          <button class="btn-op" data-action="op" data-value="sub">
+            &#8722;
+          </button>
+
+          <button class="btn-num" data-action="digit" data-value="1">1</button>
+          <button class="btn-num" data-action="digit" data-value="2">2</button>
+          <button class="btn-num" data-action="digit" data-value="3">3</button>
+          <button class="btn-op" data-action="op" data-value="add">+</button>
+
+          <button class="btn-num span2" data-action="digit" data-value="0">
+            0
+          </button>
+          <button class="btn-num" data-action="decimal">.</button>
+          <button class="btn-eq" data-action="equals">=</button>
+        </div>
+
+        <p class="hint">
+          Keyboard supported &nbsp;&middot;&nbsp; &#9003; to delete
+        </p>
+      </div>
+    </div>
+
+
+      <script src="index.js"></script>
+  </body>
+</html>
